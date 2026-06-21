@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarih Çıkmış Sorular Sınavı</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <button class="home-btn" onclick="showMenu()">
+            <i class="fas fa-home"></i> Ana Menü
+        </button>
+        <div class="logo">Tarih Çıkmış Sorular</div>
+    </div>
+
+    <div class="container">
+        <div id="menu-screen" class="menu-container">
+            <h2 class="menu-title">Sınava Hazırlık Testi</h2>
+            <p style="text-align: center; color: #555; margin-bottom: 30px;">Atatürk İlkeleri ve İnkılap Tarihi Final Sınavı sorularından derlenmiştir.</p>
+            <div class="grid-menu" style="display: flex; justify-content: center;">
+                <button onclick="startTest()" class="card-btn" style="width: 100%; max-width: 400px;">
+                    <i class="fas fa-monument"></i>
+                    <span>Tarih (İnkılap Tarihi)</span>
+                    <small>20 Çıkmış Soru</small>
+                </button>
+            </div>
+        </div>
+
+        <div id="test-screen" class="hidden">
+            <div class="test-header-image"></div>
+            <h2 id="test-title" class="test-main-title">Tarih Çıkmış Sorular</h2>
+            <div id="questions-container"></div>
+            
+            <div class="action-area">
+                <div id="result-text"></div>
+                <button id="check-btn" class="action-btn" onclick="checkAnswers()">
+                    <i class="fas fa-check-circle"></i> Sonuçları Kontrol Et
+                </button>
+                <button id="retry-btn" class="action-btn hidden retry" onclick="retryWrongAnswers()">
+                    <i class="fas fa-redo"></i> Yanlışları Tekrar Çöz
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
